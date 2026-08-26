@@ -1,5 +1,5 @@
 # RAGPipeline
-# 向量化存储,检索 top-k 相关文档
+# 向量化存储,检索 topk 相关文档
 from chromadb import Settings
 
 from config import COLLECTION_NAME, CHROMA_PATH,TOP_K

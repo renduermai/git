@@ -34,4 +34,7 @@
 | `TOP_K` | 5 | 检索返回文档数 |
 | `TEMPERATURE` | 0 | 生成温度 |
 
+## 联系方式 / Contact
 
+- 邮箱 / Email：[1124742205@qq.com](mailto:1124742205@qq.com)
+- 个人网站 / Website：[myrenduermai.com](https://myrenduermai.com)
